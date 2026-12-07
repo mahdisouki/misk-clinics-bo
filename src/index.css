@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #041d33;
+  --color-navy-mid: #123154;
+  --color-navy-light: #1a3d63;
+  --color-orange: #ff7a2e;
+  --color-orange-hover: #e86c22;
+  --color-gold: #fcbf02;
+  --color-muted: #6b8499;
+  --color-soft: #f4f7fa;
+  --color-line: #e6edf3;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fa;
+  color: #041d33;
+  font-family: Poppins, Arial, Helvetica, sans-serif;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+}
